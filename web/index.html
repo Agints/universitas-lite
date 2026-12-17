@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universitas Lite — Open-Standards Sovereign LMS Core</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Plane 1: Deep Brand Dark Left Sidebar -->
+    <aside class="sidebar" aria-label="Course catalog and standards navigation">
+      <div class="brand-header">
+        <div class="brand-wordmark">universitas<span class="brand-dot">.</span></div>
+        <div class="brand-meta">Lite &middot; Apache 2.0</div>
+      </div>
+
+      <div class="sidebar-group">
+        <div class="sidebar-label">Courses</div>
+        <nav id="course-nav" class="sidebar-nav" aria-label="Course catalog"></nav>
+      </div>
+
+      <div class="sidebar-group">
+        <div class="sidebar-label">Open Standards</div>
+        <nav class="sidebar-nav" aria-label="Standards tools">
+          <button type="button" class="nav-item" data-view="qti-exchange">IMS QTI 3.0 XML</button>
+          <button type="button" class="nav-item" data-view="xapi-ledger">xAPI / SCORM Ledger</button>
+          <button type="button" class="nav-item" data-view="lti-discovery">LTI 1.3 &amp; JWKS</button>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <label class="learner-label" for="learner-name">Learner Identity</label>
+        <input id="learner-name" class="learner-input" type="text" value="Alex Morgan" autocomplete="name" />
+        <input id="learner-email" class="learner-input" type="email" value="alex.morgan@example.gov" autocomplete="email" />
+      </div>
+    </aside>
+
+    <!-- Main Column: Plane 2 (Header) + Plane 3 (Stage Canvas) -->
+    <div class="main-column">
+      <!-- Plane 2: Immersive Colored Top Header -->
+      <header class="top-header">
+        <div class="header-top-row">
+          <div>
+            <span id="course-code" class="course-code">SAFE-101</span>
+            <h1 id="course-title" class="course-title">Loading course...</h1>
+          </div>
+          <div class="progress-summary">
+            <span id="progress-label" class="progress-label">0 of 4 steps complete</span>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-tabs" role="tablist" aria-label="Course workspace views">
+          <button type="button" role="tab" class="tab-btn active" data-view="player" aria-selected="true">Course Player</button>
+          <button type="button" role="tab" class="tab-btn" data-view="quiz" aria-selected="false">QTI 3.0 Assessment</button>
+          <button type="button" role="tab" class="tab-btn" data-view="qti-exchange" aria-selected="false">QTI XML Exchange</button>
+          <button type="button" role="tab" class="tab-btn" data-view="xapi-ledger" aria-selected="false">xAPI / SCORM</button>
+          <button type="button" role="tab" class="tab-btn" data-view="lti-discovery" aria-selected="false">LTI 1.3</button>
+        </div>
+      </header>
+
+      <!-- Plane 3: Atmospheric Stage Canvas -->
+      <div class="stage-canvas">
+        <!-- Plane 4: Single Borderless Elevated White Focal Sheet -->
+        <main id="focal-sheet" class="focal-sheet" aria-live="polite"></main>
+
+        <!-- Plane 5: Quiet Tinted Right-Hand Context & Progression Rail -->
+        <aside class="path-rail" aria-label="Course progression path">
+          <div class="rail-heading">Learning Path</div>
+          <ol id="path-spine" class="path-spine"></ol>
+          <div class="rail-divider"></div>
+          <div class="rail-heading">Standards Active</div>
+          <dl class="rail-meta">
+            <dt>Assessment</dt>
+            <dd>IMS QTI 3.0 XML</dd>
+            <dt>Telemetry</dt>
+            <dd>xAPI 1.0.3 / SCORM</dd>
+            <dt>Launch</dt>
+            <dd>LTI 1.3 OIDC + JWKS</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

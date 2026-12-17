@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite & generated artifacts
+*.db
+*.sqlite
+*.sqlite3
+sbom.cdx.json
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
